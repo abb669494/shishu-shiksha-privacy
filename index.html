@@ -3,47 +3,884 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - শিশুদের শিক্ষা বর্ণমালা ও কবিতা</title>
+  <meta name="description" content="Official Privacy Policy, Google Play Families &amp; Mixed-Audience Compliance Disclosure, Data Safety Overview, AI &amp; Original Content Notice, and Future AdMob Disclosure for শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita).">
+  <meta name="author" content="Krishna Pramanik">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy &amp; Compliance Disclosure — শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</title>
   <style>
-    body { font-family: Arial, sans-serif; line-height: 1.7; max-width: 820px; margin: 0 auto; padding: 20px; background: #f8fafc; color: #1e293b; }
-    .card { background: #ffffff; padding: 24px; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
-    h1 { color: #1d4ed8; font-size: 24px; margin-top: 0; }
-    h2 { color: #0f766e; font-size: 18px; margin-top: 22px; }
-    p, li { font-size: 15px; }
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #0f766e;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --info-bg: #eff6ff;
+      --info-border: #3b82f6;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --danger-bg: #fef2f2;
+      --danger-border: #ef4444;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", "Hind Siliguri", Arial, sans-serif;
+      line-height: 1.78;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, var(--primary-dark) 45%, var(--primary) 78%, var(--accent) 100%);
+      color: #ffffff;
+      padding: 44px 20px 54px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 4vw, 34px);
+      letter-spacing: -0.3px;
+      line-height: 1.25;
+    }
+
+    header .app-title {
+      font-size: clamp(17px, 2.5vw, 21px);
+      font-weight: 700;
+      margin: 6px auto 8px;
+      color: #e0f2fe;
+    }
+
+    header .subtitle {
+      margin: 4px auto;
+      max-width: 820px;
+      opacity: 0.94;
+      font-size: 15px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+
+    .lang-bar {
+      display: inline-flex;
+      gap: 6px;
+      margin-top: 22px;
+      background: rgba(15, 23, 42, 0.35);
+      padding: 5px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--primary-dark);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: -28px auto 52px;
+      padding: 0 16px;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--primary-dark);
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 8px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .toc a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+      color: var(--primary-dark);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    section.card h2 {
+      margin: 0 0 14px;
+      font-size: 21px;
+      color: var(--primary-dark);
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    section.card h3 {
+      margin: 20px 0 8px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 8px 0 14px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+
+    a {
+      color: var(--primary);
+      text-underline-offset: 2px;
+    }
+
+    .callout {
+      border-left: 4px solid var(--info-border);
+      background: var(--info-bg);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+
+    .callout.warn {
+      border-left-color: var(--warn-border);
+      background: var(--warn-bg);
+    }
+
+    .callout.ok {
+      border-left-color: var(--ok-border);
+      background: var(--ok-bg);
+    }
+
+    .callout.strict {
+      border-left-color: var(--danger-border);
+      background: var(--danger-bg);
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 560px;
+    }
+
+    th, td {
+      border-bottom: 1px solid var(--border-soft);
+      border-right: 1px solid var(--border-soft);
+      padding: 11px 13px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th:last-child, td:last-child { border-right: none; }
+    tr:last-child td { border-bottom: none; }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pill-no { background: #dcfce7; color: #166534; }
+    .pill-local { background: #e0f2fe; color: #075985; }
+    .pill-future { background: #fef3c7; color: #92400e; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 14px 0 16px;
+    }
+
+    .meta-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .meta-box .label {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .meta-box .val {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 3px;
+      word-break: break-word;
+    }
+
+    code {
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      word-break: break-word;
+    }
+
+    .hidden { display: none; }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    .back-top:hover { color: var(--primary); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      padding: 22px 16px 44px;
+      border-top: 1px solid var(--border-soft);
+      background: var(--surface);
+    }
+
+    @media (max-width: 640px) {
+      section.card { padding: 20px 18px; }
+      .toc { padding: 18px; }
+      header { padding: 34px 16px 46px; }
+    }
+
+    @media print {
+      .lang-bar, .back-top { display: none !important; }
+      body { background: #ffffff; }
+      section.card, .toc { box-shadow: none; break-inside: avoid; }
+    }
   </style>
 </head>
-<body>
-  <div class="card">
-    <h1>Privacy Policy</h1>
-    <p><strong>App Name:</strong> শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kabita)</p>
-    <p><strong>Developer:</strong> কৃষ্ণ প্রামানিক</p>
-    <p><strong>Last Updated:</strong> December 22, 2026</p>
+<body id="top">
+  <header>
+    <h1>Privacy Policy &amp; Compliance Disclosure</h1>
+    <div class="app-title">শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</div>
+    <p class="subtitle">Family-Friendly Educational, Cultural &amp; Bilingual Learning Android Application &bull; Published by <strong>Krishna Pramanik (কৃষ্ণ প্রামানিক)</strong></p>
+    <div class="badge-row">
+      <span class="badge">Mixed-Audience &amp; Family-Safe</span>
+      <span class="badge">No User Accounts Required</span>
+      <span class="badge">Free &amp; Ad-Free at Launch</span>
+      <span class="badge">Planned Child-Safe AdMob</span>
+      <span class="badge">Original &amp; Licensed Assets</span>
+    </div>
+    <div class="lang-bar" role="group" aria-label="Language Switcher">
+      <button type="button" class="lang-btn active" id="btn-en" aria-pressed="true" onclick="setLang('en')">English (Official)</button>
+      <button type="button" class="lang-btn" id="btn-bn" aria-pressed="false" onclick="setLang('bn')">বাংলা সংস্করণ (Bengali)</button>
+    </div>
+  </header>
 
-    <h2>1. Overview</h2>
-    <p>This Privacy Policy explains how <strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা</strong> handles information when you use our mobile application. We respect your privacy and are committed to protecting children and families.</p>
+  <main class="container">
+    <!-- ==================== ENGLISH VERSION (DEFAULT) ==================== -->
+    <div id="lang-en">
+      <nav class="toc" aria-label="Table of Contents">
+        <h2>Table of Contents</h2>
+        <ul class="toc-grid">
+          <li><a href="#en-1">1. App Identity, Publisher &amp; Scope</a></li>
+          <li><a href="#en-2">2. Mixed Audience &amp; Children's Privacy</a></li>
+          <li><a href="#en-3">3. Google Play Data Safety Overview</a></li>
+          <li><a href="#en-4">4. Information We Collect &amp; Do Not Collect</a></li>
+          <li><a href="#en-5">5. Free Launch &amp; Future AdMob Monetization</a></li>
+          <li><a href="#en-6">6. Child-Safe Advertising Guardrails</a></li>
+          <li><a href="#en-7">7. Device Permissions &amp; Local Storage</a></li>
+          <li><a href="#en-8">8. Third-Party Services &amp; External Links</a></li>
+          <li><a href="#en-9">9. Original Content, AI Illustrations &amp; Licensing</a></li>
+          <li><a href="#en-10">10. Audio (TTS) &amp; Future Visual Dictionary</a></li>
+          <li><a href="#en-11">11. Data Retention, Deletion &amp; Parental Rights</a></li>
+          <li><a href="#en-12">12. Security, Terms of Use, Updates &amp; Contact</a></li>
+        </ul>
+      </nav>
 
-    <h2>2. Information We Collect</h2>
-    <p>We do <strong>not</strong> collect, store, or share any personal information such as name, phone number, email address, location, or financial data on any external server.</p>
+      <section class="card" id="en-1">
+        <h2>1. App Identity, Publisher &amp; Scope</h2>
+        <p>This Privacy Policy and Compliance Disclosure explains how <strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</strong> ("the App") handles privacy, device permissions, content licensing, child safety, and planned monetization. The App is an independent educational and cultural Android application published by <strong>Krishna Pramanik</strong>.</p>
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="label">Application Name</div>
+            <div class="val">শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">Developer / Publisher</div>
+            <div class="val">Krishna Pramanik (কৃষ্ণ প্রামানিক)</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">Platform</div>
+            <div class="val">Android (Google Play)</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">Official Contact Email</div>
+            <div class="val"><a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a></div>
+          </div>
+          <div class="meta-box">
+            <div class="label">Effective &amp; Last Updated</div>
+            <div class="val">December 22, 2026</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">Official Policy URL</div>
+            <div class="val"><code>https://abb669494.github.io/shishu-shiksha-privacy/</code></div>
+          </div>
+        </div>
+        <p>The App provides structured Bengali and English learning modules, including vowels and consonants (স্বরবর্ণ ও ব্যঞ্জনবর্ণ), English alphabets, alphabet tracing patterns, multiplication tables (নামতা), poems (কবিতা), stories, Chanakya Niti, cultural and heritage notes, a drawing and paint studio, and interactive visual learning cards.</p>
+      </section>
 
-    <h2>3. Local Storage &amp; App Features</h2>
-    <ul>
-      <li><strong>Educational Images:</strong> Learning flashcards and educational images are loaded from our public repository and cached locally on your device for faster offline access.</li>
-      <li><strong>Drawing &amp; Paint Studio:</strong> Any artwork, coloring progress, or optional artist name you enter is stored strictly on your own device.</li>
-      <li><strong>Gallery &amp; Storage Access:</strong> Used only when you voluntarily import a photo for sketching/coloring or save your finished artwork to your phone's gallery.</li>
-      <li><strong>Text-to-Speech (Audio):</strong> Uses your device's built-in Text-to-Speech engine for Bengali and English pronunciation.</li>
-    </ul>
+      <section class="card" id="en-2">
+        <h2>2. Mixed Audience &amp; Children's Privacy Compliance</h2>
+        <p><strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</strong> is designed as an inclusive, <strong>mixed-audience and family-friendly educational application</strong> welcoming learners of all ages:</p>
+        <ul>
+          <li><strong>Young Learners (including children under 13):</strong> Foundational Bengali and English alphabets, letter tracing, basic vocabulary flashcards, multiplication tables, and guided drawing.</li>
+          <li><strong>Parents, Guardians &amp; Teachers:</strong> Co-learning tools, classroom and home teaching aids, and safe family reading time.</li>
+          <li><strong>Youth &amp; Adult Readers:</strong> Traditional and original stories, poetry, Chanakya Niti, cultural reflections, and bilingual vocabulary reference.</li>
+        </ul>
+        <div class="callout ok">
+          <strong>Strict Child-Safety Commitment (Google Play Families Policy, COPPA, GDPR-K &amp; India DPDP Act 2023)</strong>
+          Because young children may use this App, we apply child-safe privacy protections across the entire application by default. We do <strong>not</strong> require user registration, do <strong>not</strong> collect personally identifiable information (PII) from children or adults, do <strong>not</strong> offer social chat or user-to-user messaging, and do <strong>not</strong> track users across third-party apps or websites.
+        </div>
+      </section>
 
-    <h2>4. Children's Privacy</h2>
-    <p>Our app is designed for children and families. We do not knowingly collect personal data from children under 13 years of age.</p>
+      <section class="card" id="en-3">
+        <h2>3. Google Play Data Safety Overview</h2>
+        <p>To maintain full transparency with users, parents, and Google Play Data Safety declarations, the table below summarizes our data handling practices:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Collected by Developer?</th>
+                <th>Shared with Third Parties?</th>
+                <th>Details &amp; Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Personal Info</strong> (Name, Email, Address, Phone, User IDs)</td>
+                <td><span class="pill pill-no">No</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>No account creation or profile forms exist inside the App. Direct support emails are optional and external to the App.</td>
+              </tr>
+              <tr>
+                <td><strong>Location</strong> (Precise or Approximate GPS)</td>
+                <td><span class="pill pill-no">No</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>The App does not request GPS or location permissions.</td>
+              </tr>
+              <tr>
+                <td><strong>Financial Info &amp; Purchases</strong></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>The App is free with no in-app payment collection.</td>
+              </tr>
+              <tr>
+                <td><strong>Photos, Drawings &amp; Media Files</strong></td>
+                <td><span class="pill pill-local">On-Device Only</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>Artwork created in the Drawing Studio stays locally on the user's device unless the user manually shares or exports it.</td>
+              </tr>
+              <tr>
+                <td><strong>Audio / Voice Recordings</strong></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>Pronunciation uses the device's built-in Text-to-Speech (TTS) output only. Microphone permission is never requested.</td>
+              </tr>
+              <tr>
+                <td><strong>Contacts, Messages, Call Logs, Health</strong></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td><span class="pill pill-no">No</span></td>
+                <td>Never accessed, requested, or collected.</td>
+              </tr>
+              <tr>
+                <td><strong>Device or Technical Network Signals</strong></td>
+                <td><span class="pill pill-future">Launch: No / Future AdMob: Limited</span></td>
+                <td><span class="pill pill-future">Future AdMob Only</span></td>
+                <td>Standard HTTPS requests occur when loading public learning assets. If AdMob is added later, strictly non-personalized, child-safe ad SDK processing will apply.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <h2>5. Third-Party Services &amp; Ads</h2>
-    <p>The app does not contain third-party tracking SDKs, behavioral analytics, or personalized ads. All links to external content, if any, are kept strictly minimal and safe for educational use.</p>
+      <section class="card" id="en-4">
+        <h2>4. Information We Collect &amp; Do Not Collect</h2>
+        <p>We strictly follow the principle of <strong>data minimization</strong>:</p>
+        <ul>
+          <li><strong>No Developer Backend Database:</strong> We do not operate a user database and do not store user names, birth dates, phone numbers, home addresses, biometric data, device contacts, or login credentials.</li>
+          <li><strong>No Behavioral Analytics or Cross-App Tracking:</strong> We do not build behavioral profiles, sell user data, or track browsing activity outside the App.</li>
+          <li><strong>Voluntary Support Communications:</strong> If a parent, educator, or user voluntarily emails <code>krishnapramanik93@gmail.com</code> for support, feedback, or copyright inquiries, we use their email address and message solely to respond to and resolve the inquiry. We never sell or share support emails for marketing.</li>
+          <li><strong>Standard Web / Asset Hosting Logs:</strong> When the App fetches public educational images or when you open this policy page hosted on GitHub Pages, standard internet infrastructure (such as GitHub's servers) may temporarily process standard HTTP request metadata (such as IP address and browser/user-agent string) purely for content delivery and network security.</li>
+        </ul>
+      </section>
 
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted directly on this page with an updated date.</p>
+      <section class="card" id="en-5">
+        <h2>5. Free Launch &amp; Future AdMob Monetization</h2>
+        <p>Our goal is to keep <strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</strong> freely accessible without upfront fees or mandatory subscriptions.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Release Stage</th>
+                <th>App Price</th>
+                <th>Advertising Status</th>
+                <th>Compliance Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Initial Launch Version</strong></td>
+                <td>Free (₹0 / $0)</td>
+                <td><strong>No Ads</strong> (Completely Ad-Free)</td>
+                <td>No advertising SDKs active at initial release.</td>
+              </tr>
+              <tr>
+                <td><strong>Planned Future Update</strong></td>
+                <td>Free (₹0 / $0)</td>
+                <td><strong>Google AdMob</strong> (Planned)</td>
+                <td>Supports ongoing hosting, maintenance, and new Bengali/English learning modules. Privacy Policy &amp; Google Play Data Safety section will be updated before or alongside rollout.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at: <strong>[Krishnapramanik93@gmail.com]</strong></p>
-  </div>
+      <section class="card" id="en-6">
+        <h2>6. Child-Safe Advertising Guardrails (When AdMob Is Enabled)</h2>
+        <p>Because children and families use this App alongside adults, any future integration of <strong>Google AdMob</strong> will be configured to comply strictly with the <strong>Google Play Families Policy</strong> and AdMob child-directed rules:</p>
+        <ul>
+          <li><strong>Google Play Families Self-Certified Ad SDK Only:</strong> Only certified ad networks (specifically Google AdMob) will be used.</li>
+          <li><strong>Non-Personalized / Contextual Ads Only:</strong> Ad requests will be configured for non-personalized ads (NPA) with child-directed treatment flags (such as <code>tagForChildDirectedTreatment</code> / <code>tagForUnderAgeOfConsent</code> as applicable) rather than interest-based behavioral targeting.</li>
+          <li><strong>No Advertising ID Profiling for Children:</strong> We will not transmit Android Advertising ID (AAID) or persistent identifiers for personalized ad targeting to child users.</li>
+          <li><strong>Age-Appropriate Content Filtering:</strong> Maximum ad content rating will be restricted to <strong>General Audiences (G)</strong>, blocking sensitive, gambling, dating, violent, or mature categories.</li>
+          <li><strong>Clear Visual Separation &amp; Accidental-Click Prevention:</strong> Ad banners or placements will be visually labeled as ads and positioned away from drawing canvases, tracing areas, and navigation controls to avoid accidental taps.</li>
+          <li><strong>No Deceptive Ad Formats:</strong> Ads will never imitate system warnings, app download prompts, or quiz answers.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-7">
+        <h2>7. Device Permissions &amp; Local Storage</h2>
+        <p>The App requests only the minimal Android permissions necessary for its educational features:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Capability</th>
+                <th>Status</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Used</td>
+                <td>Load remote educational flashcards/images, check content updates, open policy links, and (in future updates) serve child-safe AdMob ads.</td>
+              </tr>
+              <tr>
+                <td><strong>Local App Storage / Cache</strong></td>
+                <td>Used (Internal)</td>
+                <td>Cache previously viewed educational flashcard images locally so lessons load faster and save mobile data.</td>
+              </tr>
+              <tr>
+                <td><strong>Media / Storage Export (User-Initiated Only)</strong></td>
+                <td>Optional</td>
+                <td>Triggered only when the user explicitly saves a drawing from the Drawing &amp; Paint Studio to their device gallery or selects an image to import. The App never scans or uploads private photos.</td>
+              </tr>
+              <tr>
+                <td><strong>Camera, Microphone, Contacts, SMS, Call Logs, Precise Location</strong></td>
+                <td><span class="pill pill-no">Not Requested</span></td>
+                <td>These sensitive permissions are not used by the App.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="en-8">
+        <h2>8. Third-Party Services &amp; External Links</h2>
+        <p>Depending on the app version and platform features used, the following third-party services may be involved under their respective privacy policies:</p>
+        <ul>
+          <li><strong>Google Play Services:</strong> Provides core Android distribution, security, and platform updates. Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+          <li><strong>GitHub Pages:</strong> Hosts this official Privacy Policy page and may host static public educational assets. Policy: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.</li>
+          <li><strong>Google AdMob (Planned Future Update Only):</strong> When enabled in a future release, AdMob will process limited technical requests under child-safe settings. Policy: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Data Disclosure</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>.</li>
+        </ul>
+        <div class="callout">
+          <strong>External Links Notice</strong>
+          Links to this Privacy Policy or external documentation open in your device's web browser outside the learning screens. We recommend parental supervision whenever younger children navigate external web pages.
+        </div>
+      </section>
+
+      <section class="card" id="en-9">
+        <h2>9. Original Content, AI Illustrations &amp; Intellectual Property</h2>
+        <p>We are committed to intellectual-property integrity and clear attribution across all educational materials:</p>
+        <ul>
+          <li><strong>Original Educational Curation:</strong> App design, lesson organization, bilingual explanations, cultural write-ups, and study sets are independently authored and compiled by the developer—never scraped or copied from competitor apps or private personal accounts.</li>
+          <li><strong>Public Domain &amp; Classical Works:</strong> Traditional Bengali rhymes, classical proverbs, and historical maxims (such as Chanakya Niti) are drawn from public cultural heritage and presented for educational enrichment.</li>
+          <li><strong>AI-Generated Educational Visuals:</strong> Selected botanical, animal, object, and conceptual flashcards are custom-generated using AI illustration tools specifically to provide clear, uncluttered visual learning aids.</li>
+          <li><strong>Open-License / Royalty-Free Media:</strong> Any supplementary icons or media assets are sourced from free-use or properly licensed repositories in compliance with their license terms.</li>
+          <li><strong>Copyright, Attribution &amp; Takedown Requests:</strong> If you believe any text, rhyme, or visual asset requires credit clarification or removal, please email <a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a> with details. Verified requests are reviewed promptly and resolved within 7 business days.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-10">
+        <h2>10. Audio (Text-to-Speech) &amp; Future Visual Dictionary</h2>
+        <ul>
+          <li><strong>Text-to-Speech (TTS) Pronunciation:</strong> Spoken letter and word pronunciation relies on the Android device's built-in Text-to-Speech engine (such as Google Speech Recognition &amp; Synthesis). The App does not record user voices or upload audio recordings.</li>
+          <li><strong>Planned Visual Dictionary Expansion:</strong> Future updates may introduce expanded bilingual Bengali-English visual vocabulary collections (such as fruits, vegetables, leafy greens, flowers, aquatic and terrestrial animals, everyday objects, and cultural items). Cached images remain stored locally in app storage for smooth offline viewing.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-11">
+        <h2>11. Data Retention, Deletion &amp; Parental Rights</h2>
+        <div class="callout ok">
+          <strong>No Account Deletion Needed (Zero Server-Side User Accounts)</strong>
+          Because <strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</strong> does not offer user accounts and stores no personal user profiles on developer servers, there is no remote account or cloud profile to delete.
+        </div>
+        <ul>
+          <li><strong>Delete Local App Data &amp; Cached Images:</strong> You can erase all locally cached images and app preferences at any time via Android <em>Settings &rarr; Apps &rarr; শিশুদের শিক্ষা বর্ণমালা ও কবিতা &rarr; Storage &rarr; Clear Cache / Clear Storage</em>.</li>
+          <li><strong>Uninstall the App:</strong> Uninstalling the App removes all internal app files and cached educational assets from your device. (Drawings you manually exported to your device gallery remain under your control in your gallery app.)</li>
+          <li><strong>Support Email Deletion &amp; Parental Inquiries:</strong> Parents or guardians who believe a child has emailed us directly—or any user wishing to delete prior support correspondence—may email <a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a> with the subject line <em>"Data Deletion Request"</em>. We will permanently delete the correspondence within 14 days and confirm by reply.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-12">
+        <h2>12. Security, Terms of Use, Policy Updates &amp; Contact</h2>
+        <h3>Security Practices</h3>
+        <p>All hosted policy pages and public asset endpoints use HTTPS encryption in transit wherever supported. Because we minimize data collection and do not maintain a remote user database, exposure risk to personal data is minimized by design.</p>
+
+        <h3>Educational Disclaimer &amp; Terms of Use</h3>
+        <p>All alphabets, rhymes, poems, stories, Chanakya Niti excerpts, and cultural notes are provided for general educational and cultural learning purposes. Users are welcome to use the App for personal, family, and classroom study. Unauthorized commercial redistribution, repackaging, or reverse engineering of the App and its compiled assets is prohibited.</p>
+
+        <h3>Changes to This Privacy Policy</h3>
+        <p>We may update this Privacy Policy periodically—particularly before introducing Google AdMob, new permissions, or major dictionary features. The revised policy will always be published at this permanent GitHub Pages URL with an updated "Last Updated" date.</p>
+
+        <div class="callout warn">
+          <strong>Developer &amp; Privacy Contact</strong>
+          <strong>Developer:</strong> Krishna Pramanik (কৃষ্ণ প্রামানিক)<br>
+          <strong>App Name:</strong> শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)<br>
+          <strong>Email:</strong> <a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a><br>
+          <strong>Hosted Policy URL:</strong> <code>https://abb669494.github.io/shishu-shiksha-privacy/</code>
+        </div>
+        <a class="back-top" href="#top">&uarr; Back to top</a>
+      </section>
+    </div>
+
+    <!-- ==================== BENGALI VERSION (TOGGLEABLE) ==================== -->
+    <div id="lang-bn" lang="bn" class="hidden">
+      <nav class="toc" aria-label="সূচিপত্র">
+        <h2>সূচিপত্র (বাংলা সংস্করণ)</h2>
+        <ul class="toc-grid">
+          <li><a href="#bn-1">১. অ্যাপের পরিচয় ও পরিধি</a></li>
+          <li><a href="#bn-2">২. দর্শকশ্রেণি ও শিশুদের গোপনীয়তা সুরক্ষা</a></li>
+          <li><a href="#bn-3">৩. Google Play Data Safety সারসংক্ষেপ</a></li>
+          <li><a href="#bn-4">৪. আমরা কী তথ্য সংগ্রহ করি এবং কী করি না</a></li>
+          <li><a href="#bn-5">৫. ফ্রি লঞ্চ ও ভবিষ্যৎ AdMob বিজ্ঞাপন</a></li>
+          <li><a href="#bn-6">৬. শিশু-বান্ধব বিজ্ঞাপন সুরক্ষা নীতি</a></li>
+          <li><a href="#bn-7">৭. ডিভাইস পারমিশন ও লোকাল স্টোরেজ</a></li>
+          <li><a href="#bn-8">৮. তৃতীয় পক্ষের পরিষেবা ও বাহ্যিক লিঙ্ক</a></li>
+          <li><a href="#bn-9">৯. মৌলিক বিষয়বস্তু, AI ছবি ও লাইসেন্স</a></li>
+          <li><a href="#bn-10">১০. অডিও (TTS) ও ভবিষ্যৎ ভিজ্যুয়াল ডিকশনারি</a></li>
+          <li><a href="#bn-11">১১. ডেটা মুছে ফেলা ও অভিভাবকের অধিকার</a></li>
+          <li><a href="#bn-12">১২. নিরাপত্তা, ব্যবহারের শর্তাবলি ও যোগাযোগ</a></li>
+        </ul>
+      </nav>
+
+      <section class="card" id="bn-1">
+        <h2>১. অ্যাপের পরিচয় ও পরিধি</h2>
+        <p>এই গোপনীয়তা নীতি (Privacy Policy) এবং কমপ্লায়েন্স ডিসক্লোজারটি <strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</strong> অ্যান্ড্রয়েড অ্যাপ্লিকেশনটির জন্য প্রযোজ্য। এটি <strong>কৃষ্ণ প্রামানিক (Krishna Pramanik)</strong> কর্তৃক নির্মিত ও প্রকাশিত একটি স্বাধীন শিক্ষামূলক এবং সাংস্কৃতিক অ্যাপ।</p>
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="label">অ্যাপের নাম</div>
+            <div class="val">শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">ডেভেলপার / প্রকাশক</div>
+            <div class="val">কৃষ্ণ প্রামানিক (Krishna Pramanik)</div>
+          </div>
+          <div class="meta-box">
+            <div class="label">যোগাযোগের ইমেইল</div>
+            <div class="val"><a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a></div>
+          </div>
+          <div class="meta-box">
+            <div class="label">সর্বশেষ আপডেট</div>
+            <div class="val">২২ ডিসেম্বর, ২০২৬</div>
+          </div>
+        </div>
+        <p>অ্যাপটিতে বাংলা ও ইংরেজি বর্ণমালা (স্বরবর্ণ, ব্যঞ্জনবর্ণ, English Alphabets), হাতেখড়ি বা ট্রেসিং প্যাটার্ন, নামতা, কবিতা, গল্প, চাণক্য নীতি, সাংস্কৃতিক ও ঐতিহ্যগত তথ্য, আঁকা ও রঙ করার স্টুডিও (Drawing &amp; Paint) এবং ছবির মাধ্যমে শেখার ইন্টারেক্টিভ ফ্ল্যাশকার্ড রয়েছে।</p>
+      </section>
+
+      <section class="card" id="bn-2">
+        <h2>২. দর্শকশ্রেণি ও শিশুদের গোপনীয়তা সুরক্ষা</h2>
+        <p><strong>শিশুদের শিক্ষা বর্ণমালা ও কবিতা</strong> একটি <strong>পরিবার-বান্ধব ও মিশ্র-বয়সী (Mixed-Audience)</strong> শিক্ষামূলক অ্যাপ, যা সব বয়সের মানুষের জন্য তৈরি:</p>
+        <ul>
+          <li><strong>শিশু শিক্ষার্থী (১৩ বছরের নিচে সহ):</strong> বর্ণমালা শিক্ষা, লেখা অনুশীলন, নামতা, ছবিসহ শব্দভান্ডার এবং আঁকাআঁকি।</li>
+          <li><strong>অভিভাবক ও শিক্ষক:</strong> শিশুদের সাথে বসে শেখানো এবং নিরাপদ শিক্ষামূলক স্ক্রিন টাইমের সহায়ক মাধ্যম।</li>
+          <li><strong>কিশোর ও প্রাপ্তবয়স্ক পাঠক:</strong> গল্প, কবিতা, চাণক্য নীতি, সংস্কৃতি ও দ্বিভাষিক শব্দভান্ডার।</li>
+        </ul>
+        <div class="callout ok">
+          <strong>কঠোর শিশু সুরক্ষা প্রতিশ্রুতি (Google Play Families Policy, COPPA ও ভারতের DPDP Act 2023)</strong>
+          যেহেতু শিশুরা এই অ্যাপটি ব্যবহার করতে পারে, তাই পুরো অ্যাপজুড়ে শিশু-বান্ধব গোপনীয়তা সুরক্ষা বজায় রাখা হয়। অ্যাপে কোনো অ্যাকাউন্ট খুলতে হয় না, কোনো ব্যক্তিগত তথ্য (নাম, ফোন নম্বর, ঠিকানা) নেওয়া হয় না এবং কোনো চ্যাট বা সোশ্যাল মিডিয়া ফিচার নেই।
+        </div>
+      </section>
+
+      <section class="card" id="bn-3">
+        <h2>৩. Google Play Data Safety সারসংক্ষেপ</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>তথ্যের ধরন</th>
+                <th>ডেভেলপার সংগ্রহ করে?</th>
+                <th>তৃতীয় পক্ষের সাথে শেয়ার হয়?</th>
+                <th>বিস্তারিত</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ব্যক্তিগত তথ্য</strong> (নাম, ইমেইল, ফোন, ঠিকানা)</td>
+                <td><span class="pill pill-no">না</span></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td>অ্যাপে কোনো লগইন বা সাইন-আপ ফর্ম নেই।</td>
+              </tr>
+              <tr>
+                <td><strong>লোকেশন (GPS)</strong></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td>কোনো লোকেশন পারমিশন নেওয়া হয় না।</td>
+              </tr>
+              <tr>
+                <td><strong>ছবি ও আঁকাআঁকি</strong></td>
+                <td><span class="pill pill-local">শুধু ডিভাইসে</span></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td>আঁকা ছবি শুধু ব্যবহারকারীর ফোনেই সংরক্ষিত থাকে।</td>
+              </tr>
+              <tr>
+                <td><strong>অডিও / ভয়েস রেকর্ডিং</strong></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td><span class="pill pill-no">না</span></td>
+                <td>উচ্চারণের জন্য ফোনের নিজস্ব Text-to-Speech ব্যবহৃত হয়; মাইক্রোফোন ব্যবহার হয় না।</td>
+              </tr>
+              <tr>
+                <td><strong>টেকনিক্যাল নেটওয়ার্ক সিগন্যাল</strong></td>
+                <td><span class="pill pill-future">শুরুতে না / ভবিষ্যতে সীমিত</span></td>
+                <td><span class="pill pill-future">ভবিষ্যতে শুধু AdMob</span></td>
+                <td>অনলাইন শিক্ষামূলক ছবি লোড করতে সাধারণ HTTPS ব্যবহৃত হয়। ভবিষ্যতে AdMob যুক্ত হলে শিশু-বান্ধব নীতি মানা হবে।</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="bn-4">
+        <h2>৪. আমরা কী তথ্য সংগ্রহ করি এবং কী করি না</h2>
+        <ul>
+          <li><strong>নিজস্ব কোনো ইউজার ডেটাবেস নেই:</strong> আমরা ব্যবহারকারীর নাম, বয়স, ফোন নম্বর, ঠিকানা, বায়োমেট্রিক তথ্য বা ব্যাঙ্ক কার্ডের তথ্য সংগ্রহ বা সংরক্ষণ করি না।</li>
+          <li><strong>সাপোর্ট ইমেইল:</strong> আপনি যদি কোনো প্রশ্ন বা মতামতের জন্য সরাসরি <code>krishnapramanik93@gmail.com</code>-এ ইমেইল করেন, তবে আপনার ইমেইল শুধুমাত্র উত্তর দেওয়ার কাজেই ব্যবহৃত হবে।</li>
+          <li><strong>হোস্টিং লগ:</strong> GitHub Pages থেকে পলিসি পেজ বা পাবলিক শিক্ষামূলক ছবি লোড হওয়ার সময় সার্ভারের নিরাপত্তা ও ডেলিভারির জন্য সাধারণ নেটওয়ার্ক তথ্য (যেমন IP address) সাময়িকভাবে প্রক্রিয়াকরণ হতে পারে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-5">
+        <h2>৫. ফ্রি লঞ্চ ও ভবিষ্যৎ AdMob বিজ্ঞাপন</h2>
+        <p>অ্যাপটি সবার জন্য বিনামূল্যে (₹0) রাখা হয়েছে এবং এতে কোনো বাধ্যতামূলক সাবস্ক্রিপশন নেই।</p>
+        <ul>
+          <li><strong>প্রাথমিক রিলিজ (লঞ্চ):</strong> সম্পূর্ণ ফ্রি এবং <strong>কোনো বিজ্ঞাপন নেই (Ad-Free)</strong>।</li>
+          <li><strong>ভবিষ্যৎ আপডেট:</strong> অ্যাপের রক্ষণাবেক্ষণ, হোস্টিং এবং নতুন শিক্ষামূলক কনটেন্ট যুক্ত করার খরচ চালানোর জন্য ভবিষ্যতে <strong>Google AdMob</strong> বিজ্ঞাপন যুক্ত করা হতে পারে। যুক্ত করার আগে এই প্রাইভেসি পলিসি ও প্লে স্টোরের Data Safety অংশ আপডেট করা হবে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-6">
+        <h2>৬. শিশু-বান্ধব বিজ্ঞাপন সুরক্ষা নীতি (ভবিষ্যৎ AdMob)</h2>
+        <p>ভবিষ্যতে AdMob চালু হলে Google Play Families Policy অনুযায়ী নিম্নলিখিত সুরক্ষা মানা হবে:</p>
+        <ul>
+          <li>শুধুমাত্র <strong>Google Play Families Self-Certified Ad SDK (AdMob)</strong> ব্যবহার করা হবে।</li>
+          <li><strong>Non-Personalized Ads (ব্যক্তিগত ট্র্যাকিং-মুক্ত বিজ্ঞাপন):</strong> শিশুদের জন্য <code>tagForChildDirectedTreatment</code> এবং <strong>General Audiences (G)</strong> কনটেন্ট রেটিং সেট করা থাকবে।</li>
+          <li>শিশু ব্যবহারকারীদের জন্য Advertising ID (AAID) ভিত্তিক পার্সোনালাইজড ট্র্যাকিং করা হবে না।</li>
+          <li>আঁকার ক্যানভাস বা শেখার বাটনের কাছাকাছি ভুল ক্লিক এড়াতে বিজ্ঞাপন নিরাপদ দূরত্বে ও স্পষ্টভাবে আলাদা করে রাখা হবে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-7">
+        <h2>৭. ডিভাইস পারমিশন ও লোকাল স্টোরেজ</h2>
+        <ul>
+          <li><strong>ইন্টারনেট (<code>INTERNET</code>):</strong> অনলাইন ফ্ল্যাশকার্ড ছবি লোড করা, নতুন কনটেন্ট চেক করা এবং ভবিষ্যতে বিজ্ঞাপন দেখানোর জন্য।</li>
+          <li><strong>ইমেজ ক্যাশিং (Local Cache):</strong> আগে দেখা ফ্ল্যাশকার্ড ছবিগুলো ফোনের অ্যাপ স্টোরেজে জমা থাকে যাতে পরের বার দ্রুত ও কম ডেটা খরচে লোড হয়।</li>
+          <li><strong>স্টোরেজ / মিডিয়া (ঐচ্ছিক):</strong> শুধুমাত্র আপনি যখন ড্রয়িং স্টুডিও থেকে ছবি গ্যালারিতে সেভ করতে বা কোনো ছবি ইম্পোর্ট করতে চাইবেন, তখনই অনুমতির প্রয়োজন হতে পারে।</li>
+          <li><strong>যে পারমিশন নেওয়া হয় না:</strong> Camera, Microphone, Contacts, SMS, Call Logs বা GPS Location কখনোই চাওয়া হয় না।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-8">
+        <h2>৮. তৃতীয় পক্ষের পরিষেবা ও বাহ্যিক লিঙ্ক</h2>
+        <ul>
+          <li><strong>Google Play Services:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><strong>GitHub Pages:</strong> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a></li>
+          <li><strong>Google AdMob (ভবিষ্যৎ আপডেটের জন্য):</strong> <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy Info</a></li>
+        </ul>
+        <p>অ্যাপ থেকে কোনো বাহ্যিক ওয়েব লিঙ্ক খুললে তা ডিভাইসের ব্রাউজারে ওপেন হবে। ছোট শিশুদের ক্ষেত্রে অভিভাবকের তত্ত্বাবধানের পরামর্শ দেওয়া হচ্ছে।</p>
+      </section>
+
+      <section class="card" id="bn-9">
+        <h2>৯. মৌলিক বিষয়বস্তু, AI ছবি ও লাইসেন্স</h2>
+        <ul>
+          <li><strong>মৌলিক ও সংকলিত লেখা:</strong> অ্যাপের কাঠামো, পাঠ্যব্যাখ্যা এবং সাংস্কৃতিক তথ্য ডেভেলপার কর্তৃক স্বাধীনভাবে তৈরি ও সংকলিত—অন্য কোনো অ্যাপ বা ব্যক্তিগত অ্যাকাউন্ট থেকে কপি করা নয়।</li>
+          <li><strong>চিরায়ত ও পাবলিক ডোমেইন সাহিত্য:</strong> প্রচলিত বাংলা ছড়া ও চাণক্য নীতির মতো বিষয়গুলো ঐতিহ্যগত ও শিক্ষামূলক উদ্দেশ্যে সংকলিত।</li>
+          <li><strong>AI নির্মিত শিক্ষামূলক ছবি:</strong> পরিচ্ছন্ন ও বাস্তবসম্মত শিক্ষামূলক ভিজ্যুয়াল দেওয়ার জন্য কিছু ফ্ল্যাশকার্ড ছবি AI টুলের সাহায্যে তৈরি করা হয়েছে।</li>
+          <li><strong>কপিরাইট বা ক্রেডিট অনুরোধ:</strong> কোনো ছবি বা লেখার বিষয়ে ক্রেডিট বা অপসারণের অনুরোধ থাকলে <a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a>-এ জানালে ৭ কর্মদিবসের মধ্যে ব্যবস্থা নেওয়া হবে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-10">
+        <h2>১০. অডিও (TTS) ও ভবিষ্যৎ ভিজ্যুয়াল ডিকশনারি</h2>
+        <ul>
+          <li><strong>Text-to-Speech (TTS):</strong> বর্ণ ও শব্দের উচ্চারণের জন্য অ্যান্ড্রয়েড ডিভাইসের নিজস্ব TTS ইঞ্জিন ব্যবহার করা হয়। কোনো ভয়েস রেকর্ড করা হয় না।</li>
+          <li><strong>ভবিষ্যৎ ভিজ্যুয়াল ডিকশনারি:</strong> আগামী আপডেটে ফল, শাকসবজি, ফুল, প্রাণী এবং দৈনন্দিন বস্তুর বৃহৎ বাংলা-ইংরেজি ছবির ভান্ডার যুক্ত করা হতে পারে, যা দ্রুত দেখার জন্য লোকাল ক্যাশে সংরক্ষিত হবে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-11">
+        <h2>১১. ডেটা মুছে ফেলা ও অভিভাবকের অধিকার</h2>
+        <ul>
+          <li><strong>সার্ভারে কোনো অ্যাকাউন্ট নেই:</strong> অ্যাপটিতে কোনো অ্যাকাউন্ট তৈরি হয় না, তাই সার্ভার থেকে অ্যাকাউন্ট ডিলিট করার প্রয়োজন নেই।</li>
+          <li><strong>লোকাল ডেটা মুছে ফেলা:</strong> ফোনের <em>Settings &rarr; Apps &rarr; শিশুদের শিক্ষা বর্ণমালা ও কবিতা &rarr; Storage &rarr; Clear Cache / Clear Storage</em> থেকে যেকোনো সময় ক্যাশ ও লোকাল ডেটা মুছে ফেলা যাবে।</li>
+          <li><strong>অ্যাপ আনইনস্টল:</strong> অ্যাপ আনইনস্টল করলে ফোনে থাকা সমস্ত অ্যাপ ফাইল মুছে যাবে।</li>
+          <li><strong>ইমেইল মুছে ফেলার অনুরোধ:</strong> পূর্বে পাঠানো কোনো সাপোর্ট ইমেইল মুছে ফেলতে চাইলে <code>krishnapramanik93@gmail.com</code>-এ <em>"Data Deletion Request"</em> লিখে ইমেইল করুন; ১৪ দিনের মধ্যে তা স্থায়ীভাবে মুছে ফেলা হবে।</li>
+        </ul>
+      </section>
+
+      <section class="card" id="bn-12">
+        <h2>১২. নিরাপত্তা, ব্যবহারের শর্তাবলি ও যোগাযোগ</h2>
+        <p>হোস্টেড প্রাইভেসি পলিসি এবং পাবলিক অ্যাসেট লিঙ্কের জন্য HTTPS নিরাপত্তা ব্যবহৃত হয়। অ্যাপের সমস্ত শিক্ষামূলক উপাদান সাধারণ শিক্ষা ও পারিবারিক চর্চার জন্য উন্মুক্ত; তবে অনুমতি ছাড়া বাণিজ্যিক পুনর্বিতরণ বা কপি করা নিষিদ্ধ। ভবিষ্যতে কোনো নীতিগত পরিবর্তন হলে এই GitHub Pages লিঙ্কেই নতুন তারিখসহ আপডেট করা হবে।</p>
+        <div class="callout warn">
+          <strong>ডেভেলপার যোগাযোগ</strong>
+          <strong>নাম:</strong> কৃষ্ণ প্রামানিক (Krishna Pramanik)<br>
+          <strong>অ্যাপ:</strong> শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)<br>
+          <strong>ইমেইল:</strong> <a href="mailto:krishnapramanik93@gmail.com">krishnapramanik93@gmail.com</a><br>
+          <strong>পলিসি লিঙ্ক:</strong> <code>https://abb669494.github.io/shishu-shiksha-privacy/</code>
+        </div>
+        <a class="back-top" href="#top">&uarr; ওপরে ফিরে যান</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Krishna Pramanik (কৃষ্ণ প্রামানিক) &bull; শিশুদের শিক্ষা বর্ণমালা ও কবিতা (Shishu Shiksha &amp; Kavita)
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var enBlock = document.getElementById('lang-en');
+      var bnBlock = document.getElementById('lang-bn');
+      var btnEn = document.getElementById('btn-en');
+      var btnBn = document.getElementById('btn-bn');
+
+      if (lang === 'bn') {
+        enBlock.classList.add('hidden');
+        bnBlock.classList.remove('hidden');
+        btnEn.classList.remove('active');
+        btnBn.classList.add('active');
+        btnEn.setAttribute('aria-pressed', 'false');
+        btnBn.setAttribute('aria-pressed', 'true');
+        document.documentElement.lang = 'bn';
+      } else {
+        bnBlock.classList.add('hidden');
+        enBlock.classList.remove('hidden');
+        btnBn.classList.remove('active');
+        btnEn.classList.add('active');
+        btnBn.setAttribute('aria-pressed', 'false');
+        btnEn.setAttribute('aria-pressed', 'true');
+        document.documentElement.lang = 'en';
+      }
+    }
+  </script>
 </body>
 </html>
